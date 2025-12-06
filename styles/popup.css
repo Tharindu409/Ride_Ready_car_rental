@@ -1,0 +1,66 @@
+
+.post {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+.post:hover {
+    background-color:black; 
+    transform: scale(1.05);    
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+
+.post .post-title,
+.post .post-content,
+.post .post-date {
+    transition: color 0.3s ease;
+}
+
+
+.post:hover .post-title,
+.post:hover .post-content,
+.post:hover .post-date {
+    color: #ffffff; 
+}
+
+
+.read-more:hover {
+    color: #FF5733;  
+    text-decoration: underline;
+}
+
+
+
+.car {
+    background-color: #FFFFCC;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+.car:hover {
+    background-color: #000; 
+    transform: scale(1.05);    
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+
+.car  {
+    transition: color 0.3s ease;
+}
+
+
+.car:hover {
+    color: #ffffff; 
+}

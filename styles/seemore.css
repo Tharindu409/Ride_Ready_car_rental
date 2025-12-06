@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #FFFF66;
+}
+
+h1 {
+    font-family: Arial, sans-serif;
+    font-size: 36px;
+    color: #000;
+    text-align: center;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+#para {
+    text-align: center;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 1em;
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+.back-to-blog {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 1.1em;
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.back-to-blog:hover {
+    text-decoration: underline;
+}
+
+/* Full Post Style */
+.full-post {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.full-post h2 {
+    font-size: 1.5em;
+    color: #007BFF;
+    margin-top: 20px;
+}
+
+.full-post img {
+    max-width: 100%;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+p{
+    color: black;
+}
+
+footer {
+    text-align: center;
+}

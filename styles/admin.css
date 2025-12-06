@@ -1,0 +1,102 @@
+ 
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #bbd177;
+}
+
+.dashboard {
+    width: 100%;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+p {
+    font-size: 18px;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+ 
+.button-group {
+    display: flex;
+    justify-content: center;  
+    flex-wrap: wrap;
+    position: relative;  
+}
+
+ 
+.button {
+    flex: 1 1 45%;
+    max-width: 220px;
+    margin: 10px;
+    padding: 15px 0;
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.button:hover {
+    background-color: #45a049;
+    transform: translateY(-3px);
+}
+
+.button:active {
+    background-color: #3e8e41;
+    transform: translateY(1px);
+}
+
+ 
+.button-group a[href="index.php"] {
+    background-color: #2196F3;  
+    font-weight: bold;
+    color: #fff;
+    max-width: 150px;  
+    position: absolute;
+    top: -50px;  
+    right: 0;
+    margin-right: 20px; 
+    padding: 12px 20px;
+}
+
+.button-group a[href="index.php"]:hover {
+    background-color: #1e87d2; 
+}
+
+.button-group a[href="index.php"]:active {
+    background-color: #176ea1;  
+}
+
+
+
+@media (max-width: 768px) {
+    .button-group {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .button-group a[href="index.php"] {
+        position: static;  
+        margin: 10px 0;
+        width: 80%;
+    }
+}
